@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- Power Gym · [Your name] · [Enrollment number] -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join - Power Gym</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@650;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="masthead">
+      <h1><img src="images/favicon.png" width="42" height="42" alt="">Power Gym</h1>
+      <p class="slogan">Stronger every week</p>
+    </div>
+  </header>
+  <nav aria-label="Main navigation">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="list.html">Members</a>
+      <a href="request.html" class="current" aria-current="page">Join</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+  <main>
+    <section>
+      <h2>Join the gym</h2>
+      <p class="intro">Try the form with example details. After you press Join, you can see the nine fields in the address bar.</p>
+      <form id="request-form" action="request.html" method="get">
+        <fieldset><legend>Your details</legend>
+          <label for="full_name">Full name</label><input type="text" id="full_name" name="full_name" autocomplete="name" required minlength="3" maxlength="60" placeholder="Your full name">
+          <div class="fields">
+            <div><label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" required pattern="\+998[0-9]{9}" title="Use +998 followed by nine digits" placeholder="+998901234567"></div>
+            <div><label for="email">E-mail</label><input type="email" id="email" name="email" autocomplete="email" required maxlength="80" placeholder="you@example.com"></div>
+          </div>
+        </fieldset>
+        <fieldset><legend>Membership</legend>
+          <label for="item">Plan</label><select id="item" name="item" required>
+            <option value="">Choose…</option><option>Morning</option><option>Evening</option><option>Weekend</option><option>Full day</option><option>Student</option>
+          </select>
+          <div class="fields">
+            <div><label for="amount">Months</label><input type="number" id="amount" name="amount" min="1" max="12" value="1" required></div>
+            <div><label for="day">First day</label><input type="date" id="day" name="day" required></div>
+          </div>
+          <p id="payment-label">Payment</p><div role="radiogroup" aria-labelledby="payment-label">
+            <label class="inline"><input type="radio" id="way-cash" name="way" value="cash" checked> Cash</label>
+            <label class="inline"><input type="radio" id="way-card" name="way" value="card"> Card</label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Before you send</legend>
+          <label for="comment">Comment</label><textarea id="comment" name="comment" maxlength="200" rows="4"></textarea>
+          <small>Up to 200 characters.</small>
+          <p class="note">Club rules: check in at reception, put equipment back after use and share the floor.</p>
+          <label class="inline"><input type="checkbox" id="agree" name="agree" value="yes" required> I agree with the rules</label>
+        </fieldset>
+        <div class="actions"><button type="submit">Join</button> <button type="reset" class="secondary">Clear</button></div>
+      </form>
+    </section>
+    <section class="panel">
+      <h2>Loan calculator</h2>
+      <p>Enter an amount, an annual rate and a term in months to see the monthly payment.</p>
+      <a class="cta" href="calculator.html">Open calculator</a>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Power Gym · Toychiev Nosir · A852210926014 · <a href="#top">Top</a></p>
+  </footer>
+</body>
+</html>

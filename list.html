@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Power Gym · [Your name] · [Enrollment number] -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Members - Power Gym</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@650;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="masthead">
+      <h1><img src="images/favicon.png" width="42" height="42" alt="">Power Gym</h1>
+      <p class="slogan">Stronger every week</p>
+    </div>
+  </header>
+  <nav aria-label="Main navigation">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="list.html" class="current" aria-current="page">Members</a>
+      <a href="request.html">Join</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+  <main>
+    <section class="roster">
+      <h2>Our members</h2>
+      <div class="scroll">
+        <table id="list">
+          <caption>Member visit register</caption>
+          <thead><tr><th scope="col">No</th><th scope="col">Name</th><th scope="col">Age</th><th scope="col">Visits</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+          <tbody id="rows">
+            <tr><td>1</td><td>Aziza</td><td class="num">19</td><td class="num">12</td><td class="green">Active</td><td></td></tr>
+            <tr><td>2</td><td>Bobur</td><td class="num">22</td><td class="num">30</td><td class="green">Active</td><td></td></tr>
+            <tr><td>3</td><td>Dilnoza</td><td class="num">20</td><td class="num">5</td><td class="amber">Rare</td><td></td></tr>
+            <tr><td>4</td><td>Jasur</td><td class="num">25</td><td class="num">18</td><td class="green">Active</td><td></td></tr>
+            <tr><td>5</td><td>Malika</td><td class="num">18</td><td class="num">0</td><td class="red">Never came</td><td></td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="6" id="count">In the list: 5</td></tr></tfoot>
+        </table>
+      </div>
+      <p>Up to 10 visits count as Rare. From 11 visits, a member is Active.</p>
+    </section>
+    <section class="panel editor">
+      <h2>Add a member</h2>
+      <p>This practice form puts the entry in the address bar. The table shows the five starting members.</p>
+      <form id="add-form" action="list.html" method="get">
+        <label for="name">Name</label><input id="name" name="name" type="text" required>
+        <label for="age">Age</label><input id="age" name="age" type="number" min="14" max="80" required>
+        <label for="visits">Visits</label><input id="visits" name="visits" type="number" min="0" required>
+        <button type="submit">Add</button>
+      </form>
+      <h2>Report</h2><ul id="report">
+        <li>Members: 5</li>
+        <li>Visits in total: 65</li>
+        <li>Most active: Bobur (30 visits)</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Power Gym · Toychiev Nosir · A852210926014 · <a href="#top">Top</a></p>
+  </footer>
+</body>
+</html>
